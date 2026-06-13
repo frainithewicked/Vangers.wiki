@@ -47,7 +47,7 @@ make
 
 Install '[MSYS2](https://www.msys2.org/)' to grant your windows machine accessibility to the pacman command. You do not need to launch the MSYS2 terminal. Rather, inside your MSYS2 directory (You will likely find this in  `C:\msys64\`) there should be a 'mingw64.exe' file. Run this executable, and install the following dependencies:
 ```
-pacman -S --needed --noconfirm git unzip mingw-w64-x86_64-ninja mingw-w64-x86_64-gcc mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_net mingw-w64-x86_64-cmake mingw-w64-x86_64-libogg mingw-w64-x86_64-libvorbis mingw-w64-x86_64-nasm mingw-w64-x86_64-yasm mingw-w64-x86_64-make mingw-w64-x86_64-diffutils mingw-w64-x86_64-ffmpeg
+pacman -S --needed --noconfirm git unzip mingw-w64-x86_64-ninja mingw-w64-x86_64-gcc mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_net mingw-w64-x86_64-cmake mingw-w64-x86_64-libogg mingw-w64-x86_64-libvorbis mingw-w64-x86_64-nasm mingw-w64-x86_64-yasm mingw-w64-x86_64-make mingw-w64-x86_64-ffmpeg
 ```
 Once the dependencies are installed, build Vangers and enter its file hierarchy:
 ```
