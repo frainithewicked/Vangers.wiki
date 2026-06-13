@@ -80,7 +80,29 @@ cmake -DCMAKE_BUILD_TYPE=Debug -G Ninja ..
 ninja
 cd ..
 ```
+Following this, Vangers will be successfully built, but it will need some more dependencies given to it. Perform the following command to give it these dependencies. Your new executable will be stored in 'vangers/bin' under your initial clone folder.
 
+```
+mkdir -p vangers/bin
+cp /mingw64/bin/SDL2.dll vangers/bin/
+cp /mingw64/bin/SDL2_net.dll vangers/bin/
+cp /mingw64/bin/avcodec-60.dll vangers/bin/
+cp /mingw64/bin/avformat-60.dll vangers/bin/
+cp /mingw64/bin/avutil-58.dll vangers/bin/
+cp /mingw64/bin/libogg-0.dll vangers/bin/
+cp /mingw64/bin/libvorbis-0.dll vangers/bin/
+cp /mingw64/bin/libvorbisfile-3.dll vangers/bin/
+cp /mingw64/bin/zlib1.dll vangers/bin/
+cp /mingw64/bin/libgcc_s_seh-1.dll vangers/bin/
+cp /mingw64/bin/libstdc++-6.dll vangers/bin/
+cp /mingw64/bin/libwinpthread-1.dll vangers/bin/
+cp /mingw64/bin/libva.dll vangers/bin/
+cp clunk/build/libclunk.dll vangers/bin/
+cp build/src/vangers.exe vangers/bin/
+cp build/server/vangers_server.exe vangers/bin/
+cp -r data/* vangers/bin/
+```
+This will provide you with all the DLLs you need.
 ***
 
 #### 32 bit
@@ -120,3 +142,25 @@ cmake -DCMAKE_BUILD_TYPE=Debug -G Ninja ..
 ninja
 cd ..
 ```
+Following this, Vangers will be successfully built, but it will need some more dependencies given to it. Perform the following command to give it these dependencies. Your new executable will be stored in 'vangers/bin' under your initial clone folder.
+
+```
+mkdir -p vangers/bin
+cp /mingw32/bin/SDL2.dll vangers/bin/
+cp /mingw32/bin/SDL2_net.dll vangers/bin/
+cp /mingw32/bin/avcodec-58.dll vangers/bin/
+cp /mingw32/bin/avformat-58.dll vangers/bin/
+cp /mingw32/bin/avutil-56.dll vangers/bin/
+cp /mingw32/bin/libogg-0.dll vangers/bin/
+cp /mingw32/bin/libvorbis-0.dll vangers/bin/
+cp /mingw32/bin/libvorbisfile-3.dll vangers/bin/
+cp /mingw32/bin/zlib1.dll vangers/bin/
+cp /mingw32/bin/libgcc_s_dw2-1.dll vangers/bin/
+cp /mingw32/bin/libstdc++-6.dll vangers/bin/
+cp /mingw32/bin/libwinpthread-1.dll vangers/bin/
+cp clunk/build/libclunk.dll vangers/bin/
+cp build/src/vangers.exe vangers/bin/
+cp build/server/vangers_server.exe vangers/bin/
+cp -r data/* vangers/bin/
+```
+This will provide you with all the DLLs you need.
