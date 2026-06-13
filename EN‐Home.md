@@ -129,7 +129,6 @@ cd ../..
 ...And continue to do the same with FFMPEG:
 
 ```
-# 4. Clone, configure, and install FFmpeg 6.0
 git clone --depth 1 --branch release/6.0 https://git.ffmpeg.org/ffmpeg.git ffmpeg
 cd ffmpeg
 ./configure --enable-shared --prefix=/mingw32 --disable-everything --enable-swscale --enable-zlib --enable-demuxer=avi,rawvideo --enable-decoder=png,rawvideo,h264 --enable-parser=png --enable-protocol=file --disable-d3d11va --disable-dxva2 --disable-doc --disable-ffplay --disable-ffprobe --disable-ffmpeg --disable-static --disable-bzlib --disable-libopenjpeg --disable-iconv --disable-lto --disable-avx --disable-avx2 --disable-avx512 --disable-fma4 --disable-fma3 --disable-inline-asm
@@ -150,7 +149,6 @@ cd ..
 Following this, Vangers will be successfully built, but it will need some more dependencies given to it. Perform the following command to give it these dependencies. Your new executable will be stored in 'vangers/bin' under your initial clone folder.
 
 ```
-# 7. Collect all binaries and system libraries into a single folder
 mkdir -p vangers-release/bin
 cp /mingw32/bin/SDL2.dll vangers-release/bin/
 cp /mingw32/bin/SDL2_net.dll vangers-release/bin/
