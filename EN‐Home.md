@@ -109,7 +109,7 @@ This will provide you with all the DLLs you need.
 
 If you wish to build Vangers in 32 bit form, you must first open 'mingw32.exe' inside of your msys folder and install the following dependencies:
 ```
-pacman -S --needed --noconfirm git unzip mingw-w64-i686-ninja mingw-w64-i686-gcc mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_net mingw-w64-i686-cmake mingw-w64-i686-libogg mingw-w64-i686-libvorbis mingw-w64-i686-nasm mingw-w64-i686-yasm mingw-w64-i686-make mingw-w64-i686-diffutils mingw-w64-i686-ffmpeg
+pacman -S --needed --noconfirm git unzip mingw-w64-i686-ninja mingw-w64-i686-gcc mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_net mingw-w64-i686-cmake mingw-w64-i686-libogg mingw-w64-i686-libvorbis mingw-w64-i686-nasm mingw-w64-i686-yasm mingw-w64-i686-make mingw-w64-i686-diffutils mingw-w64-i686-ffmpeg pkconf mingw-w64-i686-pkgconf
 ```
 Once the dependencies are installed, build Vangers and enter its file hierarchy:
 ```
@@ -128,19 +128,28 @@ cd ../..
 ...And continue to do the same with FFMPEG:
 
 ```
-git clone --depth 1 --branch release/6.0 https://git.ffmpeg.org/ffmpeg.git ffmpeg
-cd ffmpeg
-./configure --enable-shared --prefix=/mingw32 --disable-everything --enable-swscale --enable-zlib --enable-demuxer=avi,rawvideo --enable-decoder=png,rawvideo,h264 --enable-parser=png --enable-protocol=file --disable-d3d11va --disable-dxva2 --disable-doc --disable-ffplay --disable-ffprobe --disable-ffmpeg --disable-static --disable-bzlib --disable-libopenjpeg --disable-iconv
-mingw32-make -j4
-mingw32-make install
+git clone --depth 1 --branch release/6.0 https://ffmpeg.org ffmpeg && \
+cd ffmpeg && \
+./configure --enable-shared --prefix=/mingw64 --disable-everything \
+  --enable-swscale --enable-zlib --enable-demuxer=avi,rawvideo \
+  --enable-decoder=png,rawvideo,h264 --enable-parser=png \
+  --enable-protocol=file --disable-d3d11va --disable-dxva2 \
+  --disable-doc --disable-ffplay --disable-ffprobe --disable-ffmpeg \
+  --disable-static --disable-bzlib --disable-libopenjpeg \
+  --disable-iconv --disable-asm && \
+mingw32-make -j4 && \
+mingw32-make install && \
 cd ..
+
 ```
 Finally, we can build Vangers from source!
 ```
-mkdir -p build && cd build
+export PKG_CONFIG_PATH="/mingw64/lib/pkgconfig:$PKG_CONFIG_PATH"
+export PATH="/mingw64/bin:$PATH"
+mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE=Debug -G Ninja ..
 ninja
-cd ..
+
 ```
 Following this, Vangers will be successfully built, but it will need some more dependencies given to it. Perform the following command to give it these dependencies. Your new executable will be stored in 'vangers/bin' under your initial clone folder.
 
