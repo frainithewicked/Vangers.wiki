@@ -166,8 +166,7 @@ cp /mingw32/bin/libogg-0.dll vangers/bin/
 cp /mingw32/bin/libvorbis-0.dll vangers/bin/
 cp /mingw32/bin/libvorbisfile-3.dll vangers/bin/
 cp /mingw32/bin/zlib1.dll vangers/bin/
-cp /mingw32/bin/libgcc_s_dw2-1.dll vangers/bin/ 
-cp /mingw32/bin/libgcc_s_seh-1.dll vangers/bin/
+cp /mingw32/bin/libgcc_s_dw2-1.dll vangers/bin/ 2>nul || cp /mingw32/bin/libgcc_s_seh-1.dll vangers/bin/
 cp /mingw32/bin/libstdc++-6.dll vangers/bin/
 cp /mingw32/bin/libwinpthread-1.dll vangers/bin/
 cp /mingw32/bin/libva.dll vangers/bin/
