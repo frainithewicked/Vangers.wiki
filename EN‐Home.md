@@ -6,7 +6,7 @@
 
 
 
-###### Install the required dependencies
+###### 1. Install the required dependencies
 
 
 
@@ -23,14 +23,14 @@ sudo pacman -S --needed base-devel cmake sdl2 sdl2_net libogg libvorbis ffmpeg g
 
 ***
 
-###### Download and install Clunk
+###### 2. Download and install Clunk
 ```
 git clone https://github.com/stalkerg/clunk
 cmake -DCMAKE_INSTALL_PREFIX=/usr . && make && sudo make install
 ```
 
 
-###### Build Vangers
+###### 3. Build Vangers
 ```
 git clone https://github.com/KranX/Vangers.git
 cd Vangers 
@@ -45,6 +45,7 @@ make
 
 #### 64 bit
 
+###### 1. Setup
 Install '[MSYS2](https://www.msys2.org/)' to grant your windows machine accessibility to the pacman command. You do not need to launch the MSYS2 terminal. Rather, inside your MSYS2 directory (You will likely find this in  `C:\msys64\`) there should be a 'mingw64.exe' file. Run this executable, and install the following dependencies:
 ```
 pacman -S --needed --noconfirm git unzip mingw-w64-x86_64-ninja mingw-w64-x86_64-gcc mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_net mingw-w64-x86_64-cmake mingw-w64-x86_64-libogg mingw-w64-x86_64-libvorbis mingw-w64-x86_64-nasm mingw-w64-x86_64-yasm mingw-w64-x86_64-make mingw-w64-x86_64-ffmpeg
@@ -54,6 +55,8 @@ Once the dependencies are installed, build Vangers and enter its file hierarchy:
 git clone https://github.com/KranX/Vangers/
 cd Vangers
 ```
+
+###### 2. Dependencies (x2) Electric Boogaloo
 We will now build and install Clunk inside of this directory...
 ```
 git clone --depth 1 https://github.com/stalkerg/clunk.git clunk
@@ -73,7 +76,9 @@ mingw32-make -j4
 mingw32-make install
 cd ..
 ```
+###### 3. Final build and setting up
 Finally, we can build Vangers from source!
+
 ```
 mkdir -p build && cd build
 cmake -DCMAKE_BUILD_TYPE=Debug -G Ninja ..
@@ -106,7 +111,7 @@ This will provide you with all the DLLs you need.
 ***
 
 #### 32 bit
-
+###### 1. Setup
 If you wish to build Vangers in 32 bit form, you must first open 'mingw32.exe' inside of your msys folder and install the following dependencies:
 ```
 pacman -S --needed --noconfirm git unzip pkconf mingw-w64-i686-ninja mingw-w64-i686-gcc mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_net mingw-w64-i686-cmake mingw-w64-i686-libogg mingw-w64-i686-libvorbis mingw-w64-i686-nasm mingw-w64-i686-yasm mingw-w64-i686-make mingw-w64-i686-diffutils mingw-w64-i686-ffmpeg mingw-w64-i686-pkgconf
@@ -116,6 +121,7 @@ Once the dependencies are installed, build Vangers and enter its file hierarchy:
 git clone https://github.com/KranX/Vangers/
 cd Vangers
 ```
+###### 2. Dependencies (x2) Electric Boogaloo
 We will now build and install Clunk inside of this directory...
 ```
 git clone --depth 1 https://github.com/stalkerg/clunk.git clunk
@@ -137,6 +143,7 @@ mingw32-make install
 cd ..
 
 ```
+###### 3. Final build and setting up
 Finally, we can build Vangers from source!
 ```
 mkdir build
