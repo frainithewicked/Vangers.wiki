@@ -10,12 +10,13 @@
 
 
 
-##### _Debian/Ubuntu_
+ _Debian/Ubuntu_
 
 ```
 sudo apt-get install cmake libsdl2-dev libsdl2-net-dev libogg-dev libvorbis-dev libavcodec-dev libavformat-dev libavutil-dev git
+
 ```
-##### _Arch_
+ _Arch_
 
 ```
 sudo pacman -S --needed base-devel cmake sdl2 sdl2_net libogg libvorbis ffmpeg git
