@@ -150,22 +150,31 @@ cd ..
 Following this, Vangers will be successfully built, but it will need some more dependencies given to it. Perform the following command to give it these dependencies. Your new executable will be stored in 'vangers/bin' under your initial clone folder.
 
 ```
-mkdir -p vangers/bin
-cp /mingw32/bin/SDL2.dll vangers/bin/
-cp /mingw32/bin/SDL2_net.dll vangers/bin/
-cp /mingw32/bin/avcodec-58.dll vangers/bin/
-cp /mingw32/bin/avformat-58.dll vangers/bin/
-cp /mingw32/bin/avutil-56.dll vangers/bin/
-cp /mingw32/bin/libogg-0.dll vangers/bin/
-cp /mingw32/bin/libvorbis-0.dll vangers/bin/
-cp /mingw32/bin/libvorbisfile-3.dll vangers/bin/
-cp /mingw32/bin/zlib1.dll vangers/bin/
-cp /mingw32/bin/libgcc_s_dw2-1.dll vangers/bin/
-cp /mingw32/bin/libstdc++-6.dll vangers/bin/
-cp /mingw32/bin/libwinpthread-1.dll vangers/bin/
-cp clunk/build/libclunk.dll vangers/bin/
-cp build/src/vangers.exe vangers/bin/
-cp build/server/vangers_server.exe vangers/bin/
-cp -r data/* vangers/bin/
+# 7. Collect all binaries and system libraries into a single folder
+mkdir -p vangers-release/bin
+cp /mingw32/bin/SDL2.dll vangers-release/bin/
+cp /mingw32/bin/SDL2_net.dll vangers-release/bin/
+cp /mingw32/bin/avcodec-60.dll vangers-release/bin/
+cp /mingw32/bin/avformat-60.dll vangers-release/bin/
+cp /mingw32/bin/avutil-58.dll vangers-release/bin/
+cp /mingw32/bin/libogg-0.dll vangers-release/bin/
+cp /mingw32/bin/libvorbis-0.dll vangers-release/bin/
+cp /mingw32/bin/libvorbisfile-3.dll vangers-release/bin/
+cp /mingw32/bin/zlib1.dll vangers-release/bin/
+cp /mingw32/bin/libgcc_s_dw2-1.dll vangers-release/bin/ 2>nul || cp /mingw32/bin/libgcc_s_seh-1.dll vangers-release/bin/
+cp /mingw32/bin/libstdc++-6.dll vangers-release/bin/
+cp /mingw32/bin/libwinpthread-1.dll vangers-release/bin/
+cp /mingw32/bin/libva.dll vangers-release/bin/
+cp clunk/build/libclunk.dll vangers-release/bin/
+cp build/src/vangers.exe vangers-release/bin/
+cp build/src/vangers.pdb vangers-release/bin/
+cp build/src/vangers.exe vangers-release/bin/vangers_debug.exe
+strip vangers-release/bin/vangers.exe
+cp build/server/vangers_server.exe vangers-release/bin/
+cp build/server/vangers_server.exe vangers-release/bin/vangers_server_debug.exe
+strip vangers-release/bin/vangers_server.exe
+cp build/surmap/surmap.exe vangers-release/bin/
+cp build/surmap/surmap.pdb vangers-release/bin/
+
 ```
 This will provide you with all the DLLs you need.
