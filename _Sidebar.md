@@ -1,1 +1,1 @@
-[Русский](RU‐Home)  | [English](ENG‐Home) 
+[Русский](RU‐Home)  | [English](ENG‐Pages) 
