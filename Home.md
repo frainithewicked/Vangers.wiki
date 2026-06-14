@@ -8,6 +8,6 @@ Welcome to the Vangers wiki! Here, we provide instructions on how to build Vange
 
 <br>
 
-[Русский](RU‐Home)  |  [English](ENG‐Home)
+[Русский](RU‐Home)  |  [English](ENG‐Pages)
 </div>
 
