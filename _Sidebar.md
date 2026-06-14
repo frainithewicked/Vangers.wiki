@@ -1,6 +1,6 @@
 <div align="center">
 
-[Русский](RU‐Pages)  | [English](ENG‐Pages) 
+[Русский](RU‐Pages)  |   [English](ENG‐Pages) 
 
 [Главная/Home](Home)
 
