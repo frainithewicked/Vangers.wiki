@@ -4,7 +4,7 @@
 
 <br>
 
-Welcome to the Vangers wiki! Here, we provide instructions on how to build Vangers from source! 
+Welcome to the Vangers wiki! Here, we provide instructions on how to build Vangers from source and some other tidbits about modding and so on!
 
 <br>
 
