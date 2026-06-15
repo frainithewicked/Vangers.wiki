@@ -59,10 +59,18 @@ These filters decide what terrain you are allowed to paint on. 0 is off, 1 is on
 
 Currently unwritten, as use is unsure.
 
-4. Flood
-Lets you flood large areas depending on height. 'Flood by Terrain Type' allows you to choose what type of terrain you want to use when you flood, and 'Flood Level' chooses what level of the map to flood.
+##### Flood
+ Lets you flood large areas depending on height. 'Flood by Terrain Type' allows you to choose what type of terrain you want to use when you flood, and 'Flood Level' chooses what level of the map to flood.
 
-5. Drift
++ Drift
 Seems similar to flood? Exact details unknown.
+
+##### Toolzer
+
+This is a 'brush' of sorts. The settings are largely self explanatory, and to switch between either Toolzer or GeoNet you will need to hover over one of the settings and press enter, changes unneeded. Radius will change the size of your brush, the 'smooth zone' when your brush starts to cut off and plateau and the 'smooth mode' how the program decides to smooth your brush. The delta setting seems to determine how much pressure your brush holds.
+
+##### GeoNet
+
+Currently unwritten, as use is unsure.
 
 WIP...
