@@ -1,4 +1,4 @@
-## Overview
+## ``` Overview ```
 
 Surmap was one of the main programs used for making the worlds and their intricacies in Vangers. This fork has edited surmap to avoid some crashes and make it more usable. An overview of current changes from the source are included here:
 
@@ -11,7 +11,7 @@ Surmap was one of the main programs used for making the worlds and their intrica
 ```
 This page acts as an explanation for how to use Surmap and how its functions work. It will continue to be updated as more is cleared up.
 
-## Basic Function
+## ``` Basic Function ```
 Surmap is largely controlled through menus, but there are several necessary things to note for navigation.
 
  First, moving your mouse to the corners of the screen will dictate where the camera will move. Your coordinates and some other details about the programs current status, i.e., tools or brush size, will be located in the top left of your program. 
@@ -22,7 +22,7 @@ The second button, "COL" on launch, dictates the color of your map render. If yo
 
 Finally, the Track button, "Track OFF" on launch. This tool was likely used to create roads, however at the moment it is largely non-functioning. Out of bounds memory causes crashes when attempting to understand how track generation functions. This is being looked into!
 
-##### Misc keybinds
+#####  ``` Misc keybinds ``` 
 
 Pressing 'Tab' will enable visual measurements along the map.
 
@@ -34,18 +34,18 @@ Pressing '+/=' and '-' will zoom in and out of the map. Holding 'ctrl' while pre
 
 Pressing '[' and ']' will increase and decrease the size of the rendered inside of Surmap.
 
-## Main Menu
-The main menu of Surmap can be opened by pressing the "enter" key, and includes most of Surmaps functions. The following functions will be listed and explained below.
+## ``` ↳ Main Menu ```
+**The main menu of Surmap can be opened by pressing the "enter" key, and includes most of Surmaps functions. The following functions will be listed and explained below.**
 
 
-### Goto. . .
+####  ``` Goto... ```
 Opening this menu will allow you to set exact  coordinates for where you want to position your camera. After inserting, press enter to go to the desired location.
 
-### Mode Menu
+#### ``` ↳ Mode Menu ```
 
 The mode menu is arguably the largest in the game, so it will have some subcategories to describe its usage.
 
-##### Terrain settings.
+###### ``` Terrain settings ```
 
 1) Current Terrain
 
@@ -59,18 +59,18 @@ These filters decide what terrain you are allowed to paint on. 0 is off, 1 is on
 
 Currently unwritten, as use is unsure.
 
-##### Flood
+######  ``` Flood ```
  Lets you flood large areas depending on height. 'Flood by Terrain Type' allows you to choose what type of terrain you want to use when you flood, and 'Flood Level' chooses what level of the map to flood.
 
 //+ Drift
 Seems similar to flood? Exact details unknown.
 
-##### Toolzer
+###### ``` Toolzer ```
 
 This is a 'brush' of sorts. The settings are largely self explanatory, and to switch between either Toolzer or GeoNet you will need to hover over one of the settings and press enter, changes unneeded. Radius will change the size of your brush, the 'smooth zone' when your brush starts to cut off and plateau and the 'smooth mode' how the program decides to smooth your brush. The delta setting seems to determine how much pressure your brush holds.
 
-##### GeoNet
+###### ``` GeoNet ```
 
 Currently unwritten, as use is unsure.
 
-WIP...
+#### ``` ↳ WIP ```
